@@ -54,7 +54,7 @@ ROOT_URLCONF = 'basic_tools.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': ['interest_counter/templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
